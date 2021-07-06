@@ -1,8 +1,7 @@
 Welcome to the battleship-cpp wiki!
 
-budownie docker
+budownie docker wywołanie z głównego katalogu
 ```
-cd battleship-cpp
 docker build . -t battleship
 ```
 
