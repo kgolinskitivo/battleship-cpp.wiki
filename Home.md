@@ -11,8 +11,6 @@ kgolinski@WAR-1KGOLINS-LD:~/scrum/battleship-cpp$ docker run -it -v ${PWD}:/batt
 root@d3b1d926d515:/# ls
 battleship  bin  boot  cppunit	dev  etc  home	lib  lib64  media  mnt	opt  proc  root  run  sbin  srv  sys  tmp  usr	var
 root@d3b1d926d515:/# cd /battleship/MAKE
-root@d3b1d926d515:/battleship/MAKE# ls
-Battleship.exe	Battleship.o  GameController.a	JUnitTransform.xslt  Program.a	Program.o  TestRunner.exe  makefile
 root@d3b1d926d515:/battleship/MAKE# make TestRunner.exe
 g++ -c -o GameController.o ../Battleship.GameController.Lib/GameController.cpp
 g++ -c -o Ship.o ../Battleship.GameController.Lib/Ship.cpp
